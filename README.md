@@ -16,3 +16,7 @@
 📂 Check out my repositories below!
 
 ⚡ Fun fact: I enjoy listening to BLACKPINK while coding 🎵
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,github,vscode" />
+</p>
