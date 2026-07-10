@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi 👋, I'm Maryam
 
-<!--
-**MaryamArshad656/MaryamArshad656** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Passionate Front-End Web Developer from Pakistan
 
-Here are some ideas to get you started:
+🌱 Currently learning JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎥 I create coding tutorials on YouTube
+
+🚀 Building projects with HTML, CSS & JavaScript
+
+🎯 Goal: Become a MERN Stack Developer
+
+📂 Check out my repositories below!
+
+⚡ Fun fact: I enjoy listening to BLACKPINK while coding 🎵
