@@ -1,4 +1,5 @@
-<img width="1500" height="300" alt="Your paragraph text" src="https://github.com/user-attachments/assets/232361d8-9551-47fb-b48a-dbe4861942db" />
+<img width="1500" height="300" alt="Your paragraph text (1)" src="https://github.com/user-attachments/assets/840c6085-8091-4ac2-8858-128007916b4d" />
+
 
 # Hi 👋, I'm Maryam
 
