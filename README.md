@@ -1,4 +1,5 @@
-<img width="2000" height="1414" alt="Maryam" src="https://github.com/user-attachments/assets/0b63b295-547d-4d3c-821e-153fb0e91563" />
+<img width="1500" height="300" alt="Your paragraph text" src="https://github.com/user-attachments/assets/232361d8-9551-47fb-b48a-dbe4861942db" />
+
 # Hi 👋, I'm Maryam
 
 💻 Passionate Front-End Web Developer from Pakistan
